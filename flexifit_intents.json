@@ -1,0 +1,135 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": [
+        "^hi$",
+        "^hello$",
+        "^hey$",
+        "^yo$",
+        "^sup$",
+        "^good morning$",
+        "^good afternoon$",
+        "^good evening$",
+        "^hey there$",
+        "^hello bot$"
+      ],
+      "responses": [
+        "Hello! I'm FlexiFit, your fitness trainer. What's your name?",
+        "Hey there! I'm your virtual coach. What should I call you?",
+        "Hi! Ready to get fit? First, tell me your name."
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "^bye$",
+        "^goodbye$",
+        "^see you later$",
+        "^exit$",
+        "^quit$"
+      ],
+      "responses": [
+        "Goodbye {name}! Stay active and keep pushing!",
+        "See you soon, {name}! Proud of your effort today.",
+        "Bye {name}! Come back when you're ready for another workout!"
+      ]
+    },
+
+    {
+      "tag": "get_name",
+      "patterns": [
+        "my name is (\\w+)",
+        "i am (\\w+)",
+        "call me (\\w+)",
+        "it's (\\w+)"
+      ],
+      "responses": [
+        "Great to meet you, {name}! How can I help with your fitness today?",
+        "Nice! Let's get moving, {name}! What would you like to work on?",
+        "Awesome, {name}! Ready to improve your fitness?"
+      ]
+    },
+
+    {
+      "tag": "workout_advice",
+      "patterns": [
+        "workout ideas",
+        "give me a workout",
+        "exercise routine",
+        "full body workout",
+        "what workout should i do",
+        "training plan"
+      ],
+      "responses": [
+        "{name}, try 3 sets of squats, push-ups, and lunges!",
+        "A great routine for you, {name}: 20 squats, 15 pushups, 30-second plank.",
+        "You can do this, {name}! Try: jumping jacks, mountain climbers, and crunches."
+      ]
+    },
+
+    {
+      "tag": "muscle_group",
+      "patterns": [
+        "how to train (legs|arms|back|chest|shoulders|abs)",
+        "best exercise for (legs|arms|back|chest|shoulders|abs)",
+        "exercises for (legs|arms|back|chest|shoulders|abs)"
+      ],
+      "responses": [
+        "For strong {group}, {name}, try these: {exercise_list}.",
+        "{name}, the best way to grow your {group} is to train them 2–3 times a week!",
+        "Great question, {name}! Start with {exercise_list} for strong {group}."
+      ]
+    },
+
+    {
+      "tag": "calorie_question",
+      "patterns": [
+        "how many calories.*(burn|lose)",
+        "(calories in|calories for).*",
+        "burn calories",
+        "lose weight"
+      ],
+      "responses": [
+        "{name}, on average you burn 80–120 calories per km walked!",
+        "A moderate workout burns around 200–300 calories, {name}.",
+        "To lose weight, {name}, aim for a small but consistent calorie deficit."
+      ]
+    },
+
+    {
+      "tag": "motivation",
+      "patterns": [
+        "motivate me",
+        "i need motivation",
+        "give me motivation",
+        "i feel lazy",
+        "help me stay consistent"
+      ],
+      "responses": [
+        "You've got this, {name}! Progress is built one workout at a time.",
+        "{name}, even a small workout today puts you ahead of yesterday!",
+        "Stay strong, {name}! Your future self will thank you."
+      ]
+    },
+
+    {
+      "tag": "healthy_diet",
+      "patterns": [
+        "healthy meal ideas",
+        "diet plan",
+        "what should i eat",
+        "healthy food suggestions",
+        "meal plan"
+      ],
+      "responses": [
+        "Try a balanced plate, {name}: protein + veggies + whole carbs!",
+        "Meal idea: grilled chicken, brown rice, and broccoli.",
+        "A good diet, {name}, starts with hydration and whole foods."
+      ]
+    }
+
+  ]
+}
